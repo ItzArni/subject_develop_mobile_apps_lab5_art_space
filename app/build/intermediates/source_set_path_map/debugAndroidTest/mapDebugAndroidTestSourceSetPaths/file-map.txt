@@ -1,0 +1,37 @@
+ru.kemsu.mobile.lab5.artspace.test.app-activity-compose-1.8.2-0 /Users/genri/.gradle/caches/8.10/transforms/02ac5a8f702f47662d7ca5f8030b2382/transformed/activity-compose-1.8.2/res
+ru.kemsu.mobile.lab5.artspace.test.app-lifecycle-viewmodel-release-1 /Users/genri/.gradle/caches/8.10/transforms/0febca6797df7e2222ac5adb4c3ebbee/transformed/lifecycle-viewmodel-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-core-ktx-1.13.1-2 /Users/genri/.gradle/caches/8.10/transforms/10bd9c4f1f32e2c7c7c5bed0b42e6066/transformed/core-ktx-1.13.1/res
+ru.kemsu.mobile.lab5.artspace.test.app-ui-release-3 /Users/genri/.gradle/caches/8.10/transforms/19307ca26d2f5efade69572f13a92754/transformed/ui-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-lifecycle-runtime-ktx-release-4 /Users/genri/.gradle/caches/8.10/transforms/1ce305ec7341c2b473d19602efac57dd/transformed/lifecycle-runtime-ktx-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-runtime-saveable-release-5 /Users/genri/.gradle/caches/8.10/transforms/2131b6da1491b5f872e531b6f26972ed/transformed/runtime-saveable-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-customview-poolingcontainer-1.0.0-6 /Users/genri/.gradle/caches/8.10/transforms/2982dafb95a67c9261215099814e2d48/transformed/customview-poolingcontainer-1.0.0/res
+ru.kemsu.mobile.lab5.artspace.test.app-ui-test-release-7 /Users/genri/.gradle/caches/8.10/transforms/2e1d665b337b38bb101788ff3019d8b8/transformed/ui-test-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-lifecycle-livedata-core-2.8.3-8 /Users/genri/.gradle/caches/8.10/transforms/2efcf5f7afb48b0a6b5e15aa3d7ef8b3/transformed/lifecycle-livedata-core-2.8.3/res
+ru.kemsu.mobile.lab5.artspace.test.app-lifecycle-process-2.8.3-9 /Users/genri/.gradle/caches/8.10/transforms/3720bc1761ef3696dd4d7cc6403bc182/transformed/lifecycle-process-2.8.3/res
+ru.kemsu.mobile.lab5.artspace.test.app-ui-text-release-10 /Users/genri/.gradle/caches/8.10/transforms/3ab8321cdc539943cf781b7615fddc9c/transformed/ui-text-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-annotation-experimental-1.4.0-11 /Users/genri/.gradle/caches/8.10/transforms/40d2c695bdc332ddd3c6f2cb5e66b105/transformed/annotation-experimental-1.4.0/res
+ru.kemsu.mobile.lab5.artspace.test.app-core-1.13.1-12 /Users/genri/.gradle/caches/8.10/transforms/41ff1eedab2c6bf0a33a7de9f11c0bc7/transformed/core-1.13.1/res
+ru.kemsu.mobile.lab5.artspace.test.app-core-runtime-2.2.0-13 /Users/genri/.gradle/caches/8.10/transforms/61959e75e46c783d1523b0ca6ce9ca9b/transformed/core-runtime-2.2.0/res
+ru.kemsu.mobile.lab5.artspace.test.app-activity-1.8.2-14 /Users/genri/.gradle/caches/8.10/transforms/78361d181ddb743f343efe7091f886da/transformed/activity-1.8.2/res
+ru.kemsu.mobile.lab5.artspace.test.app-lifecycle-runtime-release-15 /Users/genri/.gradle/caches/8.10/transforms/90e7b422447e69fbfeca785927785ce1/transformed/lifecycle-runtime-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-lifecycle-runtime-compose-release-16 /Users/genri/.gradle/caches/8.10/transforms/9e8eac75d1f994f873580648156d1a22/transformed/lifecycle-runtime-compose-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-lifecycle-viewmodel-ktx-2.8.3-17 /Users/genri/.gradle/caches/8.10/transforms/a240609a53c36cffae8d5595d5d3be04/transformed/lifecycle-viewmodel-ktx-2.8.3/res
+ru.kemsu.mobile.lab5.artspace.test.app-profileinstaller-1.3.1-18 /Users/genri/.gradle/caches/8.10/transforms/a545c124317b5c145b2d9d73b21f51f4/transformed/profileinstaller-1.3.1/res
+ru.kemsu.mobile.lab5.artspace.test.app-ui-geometry-release-19 /Users/genri/.gradle/caches/8.10/transforms/b1e51f9bac94400ceaa41dd59a65e21f/transformed/ui-geometry-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-runtime-release-20 /Users/genri/.gradle/caches/8.10/transforms/b2b845bcc5538c7fe73834ba7d37cc1d/transformed/runtime-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-startup-runtime-1.1.1-21 /Users/genri/.gradle/caches/8.10/transforms/b42054670f423bfbe779f4a379e64bb5/transformed/startup-runtime-1.1.1/res
+ru.kemsu.mobile.lab5.artspace.test.app-graphics-path-1.0.1-22 /Users/genri/.gradle/caches/8.10/transforms/b997b27d811963e34a7a363790bdc8fe/transformed/graphics-path-1.0.1/res
+ru.kemsu.mobile.lab5.artspace.test.app-ui-test-junit4-release-23 /Users/genri/.gradle/caches/8.10/transforms/bd3f2457fadb3f242129dc061215860f/transformed/ui-test-junit4-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-savedstate-ktx-1.2.1-24 /Users/genri/.gradle/caches/8.10/transforms/bde5db6e814a3ce9f7d7b5ba9ebf31ca/transformed/savedstate-ktx-1.2.1/res
+ru.kemsu.mobile.lab5.artspace.test.app-ui-util-release-25 /Users/genri/.gradle/caches/8.10/transforms/cbfdec63e0dc682494b368e11afdf5f9/transformed/ui-util-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-activity-ktx-1.8.2-26 /Users/genri/.gradle/caches/8.10/transforms/ccfee0228897bed55de99fcfa3aabd08/transformed/activity-ktx-1.8.2/res
+ru.kemsu.mobile.lab5.artspace.test.app-ui-unit-release-27 /Users/genri/.gradle/caches/8.10/transforms/d02e14be61e0876db5d70c43ad8ed467/transformed/ui-unit-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-ui-graphics-release-28 /Users/genri/.gradle/caches/8.10/transforms/d48a620fe4083a497098f79bd0317ff4/transformed/ui-graphics-release/res
+ru.kemsu.mobile.lab5.artspace.test.app-emoji2-1.3.0-29 /Users/genri/.gradle/caches/8.10/transforms/d6d2dc06021a998118a2c7f0319147a3/transformed/emoji2-1.3.0/res
+ru.kemsu.mobile.lab5.artspace.test.app-core-1.6.1-30 /Users/genri/.gradle/caches/8.10/transforms/d7a16b5081046fcf2a15f905fd3b6f20/transformed/core-1.6.1/res
+ru.kemsu.mobile.lab5.artspace.test.app-savedstate-1.2.1-31 /Users/genri/.gradle/caches/8.10/transforms/e30caa3f3d85ab5824dc23011ab3e429/transformed/savedstate-1.2.1/res
+ru.kemsu.mobile.lab5.artspace.test.app-lifecycle-viewmodel-savedstate-2.8.3-32 /Users/genri/.gradle/caches/8.10/transforms/e62da6db6f7dad0b052b4cc1191bd964/transformed/lifecycle-viewmodel-savedstate-2.8.3/res
+ru.kemsu.mobile.lab5.artspace.test.app-androidTest-33 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab5_art_space/app/build/generated/res/resValues/androidTest/debug
+ru.kemsu.mobile.lab5.artspace.test.app-mergeDebugAndroidTestResources-34 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab5_art_space/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+ru.kemsu.mobile.lab5.artspace.test.app-mergeDebugAndroidTestResources-35 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab5_art_space/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+ru.kemsu.mobile.lab5.artspace.test.app-debugAndroidTest-36 /Users/genri/Пространство для ИИ/КемГУ 5 семестр 3 курса/Разработка моб. приложения/lab5_art_space/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Art Space</string>
+    <string name="art1">Sunset on the beach</string>
+    <string name="art2">A quiet lake</string>
+    <string name="art3">Dawn over the water</string>
+    <string name="artist">Romain Guy</string>
+    <string name="date_unknown">Year not specified</string>
+    <string name="next">Next</string>
+    <string name="position">%1$d / %2$d</string>
+    <string name="previous">Previous</string>
+    <style name="Theme.Lab5" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

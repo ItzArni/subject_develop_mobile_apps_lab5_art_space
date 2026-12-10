@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "ru.kemsu.mobile.lab5.artspace.app-debug-46:/drawable-nodpi_art2.jpg.flat",
+        "source": "ru.kemsu.mobile.lab5.artspace.app-main-48:/drawable-nodpi/art2.jpg"
+    },
+    {
+        "merged": "ru.kemsu.mobile.lab5.artspace.app-debug-46:/drawable-nodpi_art1.jpg.flat",
+        "source": "ru.kemsu.mobile.lab5.artspace.app-main-48:/drawable-nodpi/art1.jpg"
+    },
+    {
+        "merged": "ru.kemsu.mobile.lab5.artspace.app-debug-46:/drawable_ic_launcher.xml.flat",
+        "source": "ru.kemsu.mobile.lab5.artspace.app-main-48:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "ru.kemsu.mobile.lab5.artspace.app-debug-46:/drawable-nodpi_art3.jpg.flat",
+        "source": "ru.kemsu.mobile.lab5.artspace.app-main-48:/drawable-nodpi/art3.jpg"
+    }
+]

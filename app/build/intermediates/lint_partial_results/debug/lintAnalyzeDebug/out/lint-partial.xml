@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.5.0" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="ru.kemsu.mobile.lab5.artspace.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <entry
+            name="model"
+            string="drawable[ic_launcher(U),art1(U),art2(U),art3(U)],string[app_name(U),previous(U),next(U),art1(U),art2(U),art3(U),artist(U),date_unknown(U),position(U)],style[Theme_Lab5(U)];;;;"/>
+    </map>
+
+</incidents>
